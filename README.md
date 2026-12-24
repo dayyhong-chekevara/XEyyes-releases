@@ -1,28 +1,28 @@
-# XEyes
+# XEyyes
 
 마우스를 따라다니는 눈입니다. 옛 유닉스 화면에 있던 `xeyes`를 Mac과 Windows용으로 새로 만들었습니다.
 
-![XEyes: 마우스를 보는 눈, 휠을 돌리면 내려오는 눈꺼풀, 오래 쉬면 생기는 핏줄](preview.png)
+![XEyyes: 마우스를 보는 눈, 휠을 돌리면 내려오는 눈꺼풀, 오래 쉬면 생기는 핏줄](preview.png)
 
 ## 내려받기
 
 | 내 컴퓨터 | 파일 |
 |---|---|
-| **Mac** (인텔·애플 실리콘 공용, macOS 11 이상) | [**XEyes.dmg**](https://github.com/dayyhong-chekevara/xeyes-releases/releases/latest/download/XEyes.dmg) |
-| **Windows** 10/11 (64비트) | [**XEyes.exe**](https://github.com/dayyhong-chekevara/xeyes-releases/releases/latest/download/XEyes.exe) |
+| **Mac** (인텔·애플 실리콘 공용, macOS 11 이상) | [**XEyyes.dmg**](../../releases/latest) |
+| **Windows** 10/11 (64비트) | [**XEyyes.exe**](../../releases/latest) |
 
-Mac에서 설치 마법사가 편하면 [XEyes.pkg](https://github.com/dayyhong-chekevara/xeyes-releases/releases/latest/download/XEyes.pkg)를 받으세요. 이전 버전은 [Releases](https://github.com/dayyhong-chekevara/xeyes-releases/releases)에 있습니다.
+Mac에서 설치 마법사가 편하면 [XEyyes.pkg](../../releases/latest)를 받으세요. 이전 버전은 [Releases](../../releases)에 있습니다.
 
 ## 설치
 
-- **Mac:** `XEyes.dmg`를 열고 XEyes를 **Applications** 폴더로 끌어다 놓은 뒤 실행합니다.
-- **Windows:** 설치 과정이 없습니다. `XEyes.exe`를 원하는 폴더에 두고 실행합니다.
+- **Mac:** `XEyyes.dmg`를 열고 XEyyes를 **Applications** 폴더로 끌어다 놓은 뒤 실행합니다.
+- **Windows:** 설치 과정이 없습니다. `XEyyes.exe`를 원하는 폴더에 두고 실행합니다.
 
 ### 처음 실행할 때
 
 유료 인증서로 서명하지 않은 앱이라 처음 한 번 경고가 나옵니다.
 
-- **Mac:** 경고 창을 닫고 **시스템 설정 → 개인정보 보호 및 보안**을 연 다음, 아래쪽의 XEyes 항목에서 **그래도 열기**(Open Anyway)를 누릅니다.
+- **Mac:** 경고 창을 닫고 **시스템 설정 → 개인정보 보호 및 보안**을 연 다음, 아래쪽의 XEyyes 항목에서 **그래도 열기**(Open Anyway)를 누릅니다.
 - **Windows:** "Windows의 PC 보호" 창에서 **추가 정보 → 실행**을 누릅니다.
 
 받은 파일이 원본인지 확인하려면 각 버전에 함께 올라가는 `SHA256SUMS.txt`와 비교하세요.
@@ -41,15 +41,18 @@ Mac에서 설치 마법사가 편하면 [XEyes.pkg](https://github.com/dayyhong-
 
 ### 필요한 권한 (Mac)
 
-- **화면 기록:** 화면 캡처를 처음 쓸 때 묻습니다. 허용한 뒤 XEyes를 다시 실행하세요. 허용하지 않으면 캡처는 되지 않고, 픽셀정보는 화면을 멈추지 않은 채 사각형만 보여 줍니다.
+- **화면 기록:** 화면 캡처를 처음 쓸 때 묻습니다. 허용한 뒤 XEyyes를 다시 실행하세요. 허용하지 않으면 캡처는 되지 않고, 픽셀정보는 화면을 멈추지 않은 채 사각형만 보여 줍니다.
 - **손쉬운 사용:** 드래그 픽셀정보가 켜져 있을 때 Shift + 클릭을 처음 하면 묻습니다. 허용하지 않으면 Shift + 클릭을 한 번 더 눌러야 합니다.
 
 ## 업데이트와 삭제
 
-- **업데이트:** XEyes를 종료하고 새 파일로 바꾸면 됩니다. 설정은 그대로 유지됩니다. Mac은 위의 권한을 다시 허용해야 할 수 있습니다.
+- **업데이트:** XEyyes를 종료하고 새 파일로 바꾸면 됩니다. 설정은 그대로 유지됩니다. Mac은 위의 권한을 다시 허용해야 할 수 있습니다.
+- **이름 변경:** 1.1.0까지는 앱과 파일 이름이 XEyes였습니다. XEyyes를 처음 실행하면 예전 설정과 눈 위치를 그대로 이어받습니다.
+  - Mac: 응용 프로그램 폴더에 남은 예전 **XEyes** 앱은 지우세요. 자동 시작을 쓰셨다면 XEyyes 설정에서 **시작 프로그램 등록**을 다시 켜 주세요.
+  - Windows: 예전 XEyes를 종료한 뒤 `XEyyes.exe`를 실행하고, 예전 `XEyes.exe`는 지우세요. 자동 시작은 저절로 옮겨집니다.
 - **삭제:** 설정에서 자동 시작을 끄고, 앱을 종료한 뒤 지웁니다. 설정 파일까지 지우려면 아래 위치를 지우세요.
-  - Mac: `~/Library/Application Support/XEyes`, `~/Library/Preferences/local.xeyes.plist`
-  - Windows: `%APPDATA%\XEyes`
+  - Mac: `~/Library/Application Support/XEyyes`, `~/Library/Preferences/local.xeyyes.plist`
+  - Windows: `%APPDATA%\XEyyes`
 
 ## 저작권
 
