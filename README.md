@@ -8,10 +8,10 @@
 
 | 내 컴퓨터 | 파일 |
 |---|---|
-| **Mac** (인텔·애플 실리콘 공용, macOS 11 이상) | [**XEyyes.dmg**](../../releases/latest) |
-| **Windows** 10/11 (64비트) | [**XEyyes.exe**](../../releases/latest) |
+| **Mac** (인텔·애플 실리콘 공용, macOS 11 이상) | [**XEyyes.dmg**](../../releases/latest/download/XEyyes.dmg) |
+| **Windows** 10/11 (64비트) | [**XEyyes.exe**](../../releases/latest/download/XEyyes.exe) |
 
-Mac에서 설치 마법사가 편하면 [XEyyes.pkg](../../releases/latest)를 받으세요. 이전 버전은 [Releases](../../releases)에 있습니다.
+Mac에서 설치 마법사가 편하면 [XEyyes.pkg](../../releases/latest/download/XEyyes.pkg)를 받으세요. 이전 버전은 [Releases](../../releases)에 있습니다.
 
 ## 설치
 
