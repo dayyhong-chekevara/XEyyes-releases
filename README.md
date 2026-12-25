@@ -59,6 +59,6 @@ Mac에서 설치 마법사가 편하면 [XEyyes.pkg](../../releases/latest/downl
 
 ## 저작권
 
-© 2026 책에바라 출판사. All rights reserved.
+© 2026 chekevara. All rights reserved.
 
 셔터음: [Pixabay](https://pixabay.com) (freesound_community), Pixabay Content License

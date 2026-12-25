@@ -59,6 +59,6 @@ Right-click while dragging to cancel a measurement or a capture. If another prog
 
 ## Copyright
 
-© 2026 책에바라 출판사. All rights reserved.
+© 2026 chekevara. All rights reserved.
 
 Shutter sound: [Pixabay](https://pixabay.com) (freesound_community), Pixabay Content License
