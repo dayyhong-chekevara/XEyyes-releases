@@ -1,0 +1,64 @@
+# XEyyes
+
+[한국어](README.md) | **English**
+
+A pair of eyes that follows your mouse. It is a new take on the classic Unix `xeyes`, built for Mac and Windows.
+
+![XEyyes: eyes watching the mouse, eyelids that close as you scroll, and veins that appear after a long rest](preview.png)
+
+## Download
+
+| Your computer | File |
+|---|---|
+| **Mac** (Intel and Apple Silicon, macOS 11 or later) | [**XEyyes.dmg**](../../releases/latest/download/XEyyes.dmg) |
+| **Windows** 10/11 (64-bit) | [**XEyyes.exe**](../../releases/latest/download/XEyyes.exe) |
+
+If you prefer an installer on your Mac, get [XEyyes.pkg](../../releases/latest/download/XEyyes.pkg). Older versions are in [Releases](../../releases).
+
+## Install
+
+- **Mac:** Open `XEyyes.dmg`, drag XEyyes to the **Applications** folder, and open it.
+- **Windows:** There is nothing to install. Put `XEyyes.exe` in any folder and run it.
+
+### First launch
+
+The app isn't signed with a paid certificate, so you will see a warning once.
+
+- **Mac:** Close the warning, go to **System Settings > Privacy & Security**, scroll down to XEyyes, and click **Open Anyway**.
+- **Windows:** In the "Windows protected your PC" window, click **More info > Run anyway**.
+
+To check that your download is the original, compare it with the `SHA256SUMS.txt` file attached to each release.
+
+## What it does
+
+- **Eyes:** Drag them to move them, or drag an edge to resize them. Scroll over a pupil to change the opacity.
+- **Eyelids:** Scroll the mouse wheel to lower and raise the eyelids.
+- **Red eyes:** The eyes turn bloodshot when the mouse rests for a while (3 minutes by default).
+- **Mouse position:** The coordinates appear below the eyes. While you drag, you see the width × height instead.
+- **Measure (W × H):** Hold **Shift** and drag. The screen freezes and shows a rectangle with its size in pixels. Release the button to go back. Nothing is saved, and no text gets selected on web pages or in documents.
+- **Capture:** Hold **Ctrl + Shift** and drag. The screen freezes, and the selected area is saved to your desktop as a PNG named by date and time. On a Mac, use Control (⌃) + Shift.
+- **Settings:** Right-click the eyes to change the size, colors, startup, and more.
+- **Language:** XEyyes is in Korean if your computer is set to Korean, and in English otherwise. You can also choose the language yourself: right-click the eyes and click **XEyyes** at the top of the menu. This requires version 1.2.0 or later. Earlier versions are in Korean only.
+
+Right-click while dragging to cancel a measurement or a capture. If another program needs Shift + drag, right-click the eyes and turn off **Drag to Measure** for a while.
+
+### Permissions (Mac)
+
+- **Screen Recording:** You are asked the first time you capture the screen. After you allow it, reopen XEyyes. Without it, captures don't work, and measuring shows the rectangle without freezing the screen.
+- **Accessibility:** You are asked the first time you Shift + click while measuring is on. Without it, you need to Shift + click a second time.
+
+## Update and remove
+
+- **Update:** Quit XEyyes and replace the old file with the new one. Your settings stay. On a Mac, you may need to allow the permissions above again.
+- **New name:** Up to version 1.1.0, the app was called XEyes. XEyyes picks up your old settings and the position of the eyes the first time you open it.
+  - Mac: Delete the old **XEyes** app from the Applications folder. If it opened at login, turn on **Open at login** again in the XEyyes settings.
+  - Windows: Quit the old XEyes, run `XEyyes.exe`, and delete `XEyes.exe`. The startup setting moves over by itself.
+- **Remove:** Turn off automatic startup in the settings, quit the app, and delete it. To remove the settings too, delete these:
+  - Mac: `~/Library/Application Support/XEyyes`, `~/Library/Preferences/local.xeyyes.plist`
+  - Windows: `%APPDATA%\XEyyes`
+
+## Copyright
+
+© 2026 책에바라 출판사. All rights reserved.
+
+Shutter sound: [Pixabay](https://pixabay.com) (freesound_community), Pixabay Content License
