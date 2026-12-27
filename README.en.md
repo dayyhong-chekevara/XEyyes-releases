@@ -33,9 +33,9 @@ To check that your download is the original, compare it with the `SHA256SUMS.txt
 
 - **Eyes:** Drag them to move them, or drag an edge to resize them. Scroll over a pupil to change the opacity.
 - **Eyelids:** Scroll the mouse wheel to lower and raise the eyelids.
-- **Red eyes:** The eyes turn bloodshot when the mouse rests for a while (3 minutes by default).
+- **Red eyes:** The eyes turn bloodshot when the mouse rests for a while (3 minutes by default). Turn this on or off with **Red eyes** in the settings, and set the time from 1 to 10 minutes with **Red eyes after**. Turning it off requires version 1.3.3 or later.
 - **Mouse position:** The coordinates appear below the eyes. While you drag, you see the width × height instead.
-- **Measure (W × H):** Hold **Shift** and drag. The screen freezes and shows a rectangle with its size in pixels. Release the button to go back. Nothing is saved, and no text gets selected on web pages or in documents.
+- **Measure (W × H):** Hold **Shift** and drag. The screen freezes and shows a rectangle with its size in pixels. The size appears just outside the corner where the cursor is. Release the button to go back. Nothing is saved, and no text gets selected on web pages or in documents.
 - **Ruler (mm):** While you measure, thin gray ruler marks appear along the top and right of the rectangle, and the size is also shown in mm, such as `260 × 156 / 50.0 × 30.0 mm`. The long marks are 10 mm apart. Turn it on or off with **Show ruler (mm)** in the settings. This requires version 1.3.0 or later.
 - **Ruler calibration:** If the ruler doesn't match a real one, click **Calibrate…** next to **Show ruler (mm)** in the settings, hold a bank card against the screen with its left edge at 0, and drag the dot to its right edge. You can also use a ruler (100 mm). Each monitor keeps its own calibration. If you see ≈ before the mm values, the monitor didn't report its size and the value is an estimate, so please calibrate. This requires version 1.3.0 or later.
 - **Capture:** Hold **Ctrl + Shift** and drag. The screen freezes, and the selected area is saved to your desktop as a PNG named by date and time. On a Mac, use Control (⌃) + Shift.
